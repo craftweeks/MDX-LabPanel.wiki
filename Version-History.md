@@ -1,5 +1,3 @@
-# Version History
-
 v0.2 2017-1-6
 
 	* Move to a target position at once
