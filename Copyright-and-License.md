@@ -1,9 +1,14 @@
-Copyright and LicenseCopyright 2016 - 2017, Chris KY FUNG and the contributors in DTClub.swc.HK CNC group
+# Copyright and License
+
+Copyright 2016 - 2017, Chris KY FUNG and the contributors in DTClub.swc.HK CNC group
+
 License GNU AFFERO GENERAL PUBLIC LICENSE Version 3 (GNU AGPLv3) 
 
 
+***
 
-  GNU AFFERO GENERAL PUBLIC LICENSE
+
+                    GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <http://fsf.org/>
