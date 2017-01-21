@@ -10,4 +10,4 @@ A custom control panel developed for Roland MODELA MDX-15/20 desktop CNC milling
  * Useful for resuming interrupted machining processes with exact the same ZO setting, no matter the machine has been powered off or reset accidentally
 
 # Screenshot
-![screenshot of v0.2](../raw/master/Screenshot%20of%20v0.2.png)
+![screenshot of v0.2](raw/master/Screenshot%20of%20v0.2.png)
