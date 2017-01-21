@@ -8,3 +8,6 @@ A custom control panel developed for Roland MODELA MDX-15/20 desktop CNC milling
 * Enables to input the ZO value (custom zero position for z-axis) accurately
  * Instead of leveling the tool with your eyes and UP and DOWN buttons on the machine
  * Useful for resuming interrupted machining processes with exact the same ZO setting, no matter the machine has been powered off or reset accidentally
+
+# Screenshot
+![screenshot of v0.2](../../raw/master/Screenshot%20of%20v0.2.png)
