@@ -1,28 +1,21 @@
-Welcome to the modela_mdx-15_20_control_panel_scilab wiki!
+# Welcome to the modela_mdx-15_20_control_panel_scilab wiki!
 
-modela_mdx-15_20_control_panel_scilabScilab-Programmed GUI Control Panel for Roland MODELA MDX-15/20 CNC Machine For Windows
-UsageA custom control panel developed for Roland MODELA MDX-15/20 desktop CNC milling machine.
+Scilab-Programmed GUI Control Panel for Roland MODELA MDX-15/20 CNC Machine For Windows
 
-	* GUI buttons and indicators for manipulating the tool position of this 3-axis CNC milling machine
-	* Enables to input the ZO value (custom zero position for z-axis) accurately
-	* 
-		* Instead of leveling the tool with your eyes and UP and DOWN buttons on the machine
-		* Useful for resuming interrupted machining processes with exact the same ZO setting, no matter the machine has been powered off or reset accidentally
+# Usage
+A custom control panel developed for Roland MODELA MDX-15/20 desktop CNC milling machine.
+* GUI buttons and indicators for manipulating the tool position of this 3-axis CNC milling machine
+* Enables to input the ZO value (custom zero position for z-axis) accurately
+ * Instead of leveling the tool with your eyes and UP and DOWN buttons on the machine
+ * Useful for resuming interrupted machining processes with exact the same ZO setting, no matter the machine has been powered off or reset accidentally
 
 
-Prerequisite
-	* Scilab 5.5 or above (recommended) > What is Scilab ? > Scilab is free and open source software for numerical computation providing a powerful computing environment for engineering and scientific applications. Official Site of Scilab (http://www.scilab.org/)
-	* MDX-15/20 is connected with port COM1
+# Prerequisite
+ * Scilab 5.5 or above (recommended) > What is Scilab ? > Scilab is free and open source software for numerical computation providing a powerful computing environment for engineering and scientific applications. Official Site of Scilab (http://www.scilab.org/)
+ * MDX-15/20 is connected with port COM1
 
-How To Use
-	1. Launch Scilab
-	2. Choose File > Execute, and then select ControlPanel.sce in the file selection dialog
-	3. Press Reset to zero out z-axis
-	4. Press Home to zero out x- and y-axes
+# How To Use
 
-YouTube:Please visit and subscribe our YouTube channel [DTClub.swc.HK]
-
-	* Introduction for v0.1. - Custom GUI Control Panel for Roland MODELA MDX-15/20 CNC Machine (Scilab-Programmed GUI)
 
 Version Historyv0.2 2017-1-6
 
