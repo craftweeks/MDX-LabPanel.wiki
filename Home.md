@@ -8,27 +8,3 @@ A custom control panel developed for Roland MODELA MDX-15/20 desktop CNC milling
 * Enables to input the ZO value (custom zero position for z-axis) accurately
  * Instead of leveling the tool with your eyes and UP and DOWN buttons on the machine
  * Useful for resuming interrupted machining processes with exact the same ZO setting, no matter the machine has been powered off or reset accidentally
-
-
-# Prerequisite
- * Scilab 5.5 or above (recommended) > What is Scilab ? > Scilab is free and open source software for numerical computation providing a powerful computing environment for engineering and scientific applications. Official Site of Scilab (http://www.scilab.org/)
- * MDX-15/20 is connected with port COM1
-
-# How To Use
-
-
-Version Historyv0.2 2017-1-6
-
-	* Move to a target position at once
-
-v0.1 2016-12-23
-
-	* Move instantly after press a direction button
-	* Set custom Z0 level
-
-Future Development Plan
-	* Choose a COM port number
-	* Spindle On/Off
-
-Copyright and LicenseCopyright 2016 - 2017, Chris KY FUNG and the contributors in DTClub.swc.HK CNC group
-License GNU AFFERO GENERAL PUBLIC LICENSE Version 3 (GNU AGPLv3)
