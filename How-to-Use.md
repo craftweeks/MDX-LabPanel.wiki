@@ -3,7 +3,7 @@
 3. Press Reset to zero out z-axis
 4. Press Home to zero out x- and y-axes
 
-#YouTube:
+##YouTube:
 Please visit and subscribe our YouTube channel [DTClub.swc.HK]
 
 For v0.1.
