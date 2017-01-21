@@ -1,5 +1,3 @@
-# How to Use
-
 1. Launch Scilab
 2. Choose File > Execute, and then select ControlPanel.sce in the file selection dialog
 3. Press Reset to zero out z-axis
