@@ -1,4 +1,4 @@
-# Welcome to the modela_mdx-15_20_control_panel_scilab wiki!
+# Welcome to MDX LabPanel wiki!
 
 Scilab-Programmed GUI Control Panel for Roland MODELA MDX-15/20 CNC Machine For Windows
 
